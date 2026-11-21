@@ -10,7 +10,7 @@ An audio visual project: boxes for the booth, mods for the gear you own, visuals
 
 ## What we make
 
-- **Mods**: [DJS-1000 mods](https://commitcollective.cc/djs1000/mods/) load from a USB stick without firmware flashing. The [DJS-1000 emulator](https://github.com/commit-collective/djs1000-emu) runs the real app with an optional virtual deck or scripted off-screen UI.
+- **Mods**: [DJS-1000 mods](https://commitcollective.cc/djs1000/mods/) load from a USB stick without firmware flashing. The [DJS-1000 emulator](https://github.com/commit-collective/djs1000-emulator) runs the real app with an optional virtual deck or scripted off-screen UI.
 - **Software**: [Deckbench](https://github.com/commit-collective/deckbench) supplies simulated decks and mixers for network tests. cc.Stencil, a spectral effects plugin, is in progress.
 - **Hardware**: boxes for the booth, a looper (cc.BufferBox) and an interop box (cc.LinkBox). In progress.
 - **Visual**: visuals and lighting, built in TouchDesigner.
@@ -23,9 +23,9 @@ An audio visual project: boxes for the booth, mods for the gear you own, visuals
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/commit-collective/djs1000-emu"><img src="https://commitcollective.cc/djs1000/emulator/hero.png" alt="DJS-1000 emulator: the virtual deck beside the app's screen and the list of mods" width="100%"></a>
+<a href="https://github.com/commit-collective/djs1000-emulator"><img src="https://commitcollective.cc/djs1000/emulator/hero.png" alt="DJS-1000 emulator: the virtual deck beside the app's screen and the list of mods" width="100%"></a>
 <br>
-<b><a href="https://github.com/commit-collective/djs1000-emu">DJS-1000 emulator</a></b><br>
+<b><a href="https://github.com/commit-collective/djs1000-emulator">DJS-1000 emulator</a></b><br>
 The DJS-1000's own application running on your computer, with a virtual deck.
 </td>
 <td width="50%" valign="top">
