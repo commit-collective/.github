@@ -20,8 +20,8 @@ in the project's README. Compare with the templates when upgrading.
 
 The pin is LLVM 18.1.8, the same on every system and in CI. clang-format and clang-tidy come as Python wheels
 (`pip install clang-format==18.1.8 clang-tidy==18.1.8`), so no system install or `PATH` change is needed. A
-check finds the tool through an environment variable or the `PATH`, prints the path and version it uses, and
-fails on a missing tool or another version.
+check takes the tool from an environment variable, or else tries each one on the `PATH` until one has the pinned
+version. It prints the path and version it uses, and fails on a missing tool or another version.
 
 ## Commands
 
@@ -44,7 +44,8 @@ Generated files, SDKs, dependencies and build folders stay out.
 2. Commit the files and the commands. Show that bad formatting, a known lint finding and a missing tool fail.
 3. Format the whole tree in one commit that changes nothing else. Run the tests again and check that a second
    pass changes nothing. List that commit in `.git-blame-ignore-revs` in the next commit.
-4. Add the checks to CI. No required check starts red: fix or turn off what fails before it is required.
+4. Add the checks to CI. No required check starts red: fix what fails before it is required. A check that is
+   turned off instead is a deliberate choice, listed with its reason in the configuration.
 5. Fix the findings in their own commits, apart from the formatting.
 
 ## Real-time code
