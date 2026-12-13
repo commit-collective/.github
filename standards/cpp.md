@@ -18,8 +18,9 @@ in the project's README. Compare with the templates when upgrading.
 
 ## Tools
 
-The pin is LLVM 18.1.8, the same on every system and in CI. clang-format and clang-tidy come as Python wheels
-(`pip install clang-format==18.1.8 clang-tidy==18.1.8`), so no system install or `PATH` change is needed. A
+The pin is LLVM 19.1.0, the same on every system and in CI. The MSVC library in current Visual Studio 2022 refuses
+an older clang, so clang-tidy needs at least 19 to read Windows code. clang-format and clang-tidy come as Python
+wheels (`pip install clang-format==19.1.0 clang-tidy==19.1.0`), so no system install or `PATH` change is needed. A
 check takes the tool from an environment variable, or else tries each one on the `PATH` until one has the pinned
 version. It prints the path and version it uses, and fails on a missing tool or another version.
 
